@@ -4,18 +4,22 @@ extends Control
 
 @onready var label_resultado = $VBoxContainer/Resultado
 
+var heroi = Personagem.criar_guerreiro("Herói")
+var inimigo = Personagem.criar_goblin("Goblin")
+
+
 func _ready():
-	botao_rolar.pressed.connect(_on_botao_rolar_pressed)
+	botao_rolar.text = "Atacar"
+	botao_rolar.pressed.connect(_ao_apertar_botao_rolar)
 
-	var heroi = Personagem.criar_guerreiro("Teste")
-	print("Nome: %s, HP: %d/%d, CA: %d, Bônus de Ataque: %d" % [heroi.nome, heroi.hp, heroi.max_hp, heroi.ca, heroi.bonus_ataque])
-	heroi.receber_dano(5)
-	print("Nome: %s, HP: %d/%d, CA: %d, Bônus de Ataque: %d" % [heroi.nome, heroi.hp, heroi.max_hp, heroi.ca, heroi.bonus_ataque])
+func _ao_apertar_botao_rolar():
+	var resultado = Combate.atacar(heroi, inimigo)
 
-func _on_botao_rolar_pressed():
-	var sides = 20
-	var rolls = 1
-	var modifier = 0
-	var dados = Dados.new()
-	var resultados: Array = dados.rolar_dado(sides, rolls, modifier)
-	label_resultado.text = "Resultado: " + str(resultados)
+	if not inimigo.esta_vivo():
+		resultado += "\n%s foi derrotado!" % inimigo.nome
+		botao_rolar.disabled = true
+	
+
+	label_resultado.text = resultado
+	botao_rolar.text = "Atacar novamente"
+	botao_rolar.disabled = not (heroi.esta_vivo() and inimigo.esta_vivo())
