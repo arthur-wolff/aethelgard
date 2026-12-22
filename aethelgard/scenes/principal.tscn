@@ -5,8 +5,9 @@
 [node name="Principal" type="Control" unique_id=584351632]
 layout_mode = 3
 anchors_preset = 0
+offset_top = -2.0
 offset_right = 915.0
-offset_bottom = 479.0
+offset_bottom = 477.0
 script = ExtResource("1_1k33c")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=705351559]
@@ -20,6 +21,13 @@ theme_override_constants/separation = 24
 alignment = 1
 
 [node name="Rolar" type="Button" parent="VBoxContainer" unique_id=361948333]
+custom_minimum_size = Vector2(260, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 32
+text = "Rolar d20"
+
+[node name="Pocao" type="Button" parent="VBoxContainer" unique_id=1090074538]
 custom_minimum_size = Vector2(260, 70)
 layout_mode = 2
 size_flags_horizontal = 4

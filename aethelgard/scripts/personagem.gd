@@ -9,6 +9,7 @@ var ca: int
 var bonus_ataque: int
 var bonus_dano: int = 0
 var dado_dano: int = 6
+var pocoes: int = 3
 
 func _init(nome: String, hp: int, ca: int, bonus_ataque: int, bonus_dano: int = 0, dado_dano: int = 6):
 	self.nome = nome
@@ -20,9 +21,17 @@ func _init(nome: String, hp: int, ca: int, bonus_ataque: int, bonus_dano: int = 
 	self.dado_dano = dado_dano
 
 
+func beber_pocao() -> String:
+	if pocoes > 0:
+		var cura = Dados.rolar(4, 2, 2)  # Rola 2d4 + 1
+		hp = min(hp + cura, max_hp)
+		pocoes -= 1
+		return "%s bebeu uma poção e recuperou %d de HP!" % [nome, cura]
+	else:
+		return "%s não tem mais poções!" % nome
 
 func receber_dano(dano: int):
-	hp = maxi(hp-dano, 0)
+	hp = max(hp-dano, 0)
 
 func esta_vivo() -> bool:
 	return hp > 0
