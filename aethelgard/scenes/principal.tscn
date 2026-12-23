@@ -38,6 +38,13 @@ size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 32
 text = "Rolar d20"
 
+[node name="Avancar" type="Button" parent="VBoxContainer" unique_id=416773755]
+custom_minimum_size = Vector2(260, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 32
+text = "Rolar d20"
+
 [node name="Resultado" type="Label" parent="VBoxContainer" unique_id=226601729]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20

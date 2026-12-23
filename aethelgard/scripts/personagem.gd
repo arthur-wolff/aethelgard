@@ -43,4 +43,10 @@ static func criar_ladino(nome: String) -> Personagem:
 	return Personagem.new(nome, 12, 14, 2, 3, 6)
 
 static func criar_goblin (nome: String = "goblin") -> Personagem:
-	return Personagem.new(nome, 7, 15, 4, 2, 6)
+	return Personagem.new(nome, 7, 10, 4, 2, 6)
+
+static func criar_esqueleto(nome: String = "esqueleto") -> Personagem:
+	return Personagem.new(nome, 10, 12, 2, 8 )
+
+static func criar_boss(nome: String = "Guardiao") -> Personagem:
+	return Personagem.new(nome,25, 13, 5, 10)
