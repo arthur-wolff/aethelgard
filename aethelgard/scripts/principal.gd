@@ -6,7 +6,7 @@ extends Control
 
 @onready var label_resultado = $VBoxContainer/Resultado
 
-var heroi = Personagem.criar_guerreiro("Herói")
+var heroi: Personagem = Jogo.heroi
 var inimigo = Personagem.criar_goblin("Goblin")
 var turno = 1
 
@@ -40,7 +40,7 @@ func _turno_inimigo(texto:String):
 	_atualizar(texto)
 
 func _atualizar(texto:String):
-	label_resultado.text = texto + "\nHeroi: %d HP | Goblin: %d HP" %[heroi.hp, inimigo.hp]
+	label_resultado.text = texto + "\n%s: %d HP | Goblin: %d HP" %[heroi.nome,heroi.hp, inimigo.hp]
 
 	var acabou := not (heroi.esta_vivo() and inimigo.esta_vivo())
 	botao_rolar.disabled = acabou
