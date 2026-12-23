@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://c61li7tfnfxh0"]
+
+[ext_resource type="Script" uid="uid://mgtl54t5b7h8" path="res://scripts/criacao.gd" id="1_3ddi8"]
+
+[node name="Criacao" type="Control" unique_id=1503167050]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3ddi8")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=834047464]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 149.0
+offset_right = 405.0
+offset_bottom = 204.0
+scale = Vector2(6.522388, 3.6774194)
+
+[node name="Nome" type="LineEdit" parent="VBoxContainer" unique_id=604082705]
+layout_mode = 2
+
+[node name="Guerreiro" type="Button" parent="VBoxContainer" unique_id=733446983]
+layout_mode = 2
+text = "Guerreiro"
+
+[node name="Ladino" type="Button" parent="VBoxContainer" unique_id=925594562]
+layout_mode = 2
+text = "Ladino"

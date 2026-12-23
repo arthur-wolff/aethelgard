@@ -12,11 +12,13 @@ script = ExtResource("1_1k33c")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=705351559]
 layout_mode = 0
-offset_left = 3.0517578e-05
-offset_top = 4.0000153
-offset_right = 260.00003
-offset_bottom = 153.00002
+offset_left = 213.00002
+offset_top = 121.00001
+offset_right = 473.0
+offset_bottom = 337.0
 scale = Vector2(1.6834862, 1.0620155)
+size_flags_vertical = 5
+layout_direction = 1
 theme_override_constants/separation = 24
 alignment = 1
 
@@ -24,6 +26,8 @@ alignment = 1
 custom_minimum_size = Vector2(260, 70)
 layout_mode = 2
 size_flags_horizontal = 4
+size_flags_vertical = 5
+layout_direction = 1
 theme_override_font_sizes/font_size = 32
 text = "Rolar d20"
 
