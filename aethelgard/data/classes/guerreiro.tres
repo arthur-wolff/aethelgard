@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Classe" format=3 uid="uid://dlfbnding4kve"]
+
+[ext_resource type="Script" uid="uid://cnrxho4ciw0sx" path="res://scripts/classe.gd" id="1_vplit"]
+
+[resource]
+script = ExtResource("1_vplit")
+nome = "guerreiro"
+dado_vida = 10
+dado_dano = 8
+metadata/_custom_type_script = "uid://cnrxho4ciw0sx"

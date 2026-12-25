@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Classe" format=3 uid="uid://cx3n1mrn5sdo8"]
+
+[ext_resource type="Script" uid="uid://cnrxho4ciw0sx" path="res://scripts/classe.gd" id="1_laga8"]
+
+[resource]
+script = ExtResource("1_laga8")
+nome = "ladino"
+dado_vida = 6
+dado_dano = 4
+atributo_ataque = "destreza"
+metadata/_custom_type_script = "uid://cnrxho4ciw0sx"

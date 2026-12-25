@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Raca" format=3 uid="uid://bc68eaku6m2qs"]
+
+[ext_resource type="Script" uid="uid://dccnh8vwk2qa7" path="res://scripts/raca.gd" id="1_sqkd6"]
+
+[resource]
+script = ExtResource("1_sqkd6")
+nome = "humano"
+metadata/_custom_type_script = "uid://dccnh8vwk2qa7"
